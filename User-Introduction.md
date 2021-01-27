@@ -1,6 +1,9 @@
 # User Introduction
 Welcome to the user introduction page of Steve's Series | Components! Steve's Series | Components is a plugin that was primarily made for RPG servers. It adds components to the game. A component can, in theory, be absolutely anything, but the components that you will primarily see will be map components and block components, as they are the 2 builtin component bases. So, you ask, as a server admin, what can you do with those? Well, you can do absolutely anything. You want a cool shop that uses in-world interaction? Or a door that opens by touching a fancy panel? This is exactly what this plugin is for!
 
+# Basic Components Plugin
+The Steve's Series | Basic Components plugin is intended for demonstrating the features of Steve's Series | Components, although it doesn't mean that it can't be used for production servers. _<coming soon>_
+
 # Plugin Configuration
 There is only one configuration file, "locale.yml". The documentation is inside the file itself. Also note that that file won't update automatically after you upgrade the plugin, so if a new locale entry has been added in the new version of the plugin, you'll have to manually add it to your locale.yml file! Nothing else in the plugin can be configured, although if you have any suggestions, feel free to post them on the [issue tracker](https://github.com/SteveTheEngineer/SS-Components/issues)
 
