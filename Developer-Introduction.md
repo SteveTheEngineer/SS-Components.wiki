@@ -72,11 +72,15 @@ public class MyComponent extends BlockComponent implements ActivatableComponent 
 
     @Override
     public void writeToJson(JsonObject object) {
+        super.writeToJson(object); // ALWAYS call the super method of the method you're overriding, especially in classes that extend MapComponent
+
         object.addProperty("activated", this.activated);
     }
 
     @Override
     public void readFromJson(JsonObject object) {
+        super.readFromJson(object);
+
         this.activated = object.get("activated").getAsBoolean();
     }
 
