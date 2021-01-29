@@ -36,6 +36,7 @@ public class MyComponent extends MapComponent {
             public void onClick(Player player, MapData data, MapClickType type, int x, int y, float rawX, float rawY) {
                 if(GridInventory.isInside(x, y, 31, 31, 64, 64)) { // I suggest using Steve's Series | Inventory GUI Library for this purpose
                     self.state = !self.state;
+                    data.rerender();
                 }
             }
         });
