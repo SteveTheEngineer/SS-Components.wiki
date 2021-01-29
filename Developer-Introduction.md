@@ -5,7 +5,7 @@ Welcome to the developer introduction of the Steve's Series | Components! If you
 Make sure to read the whole [User Introduction](https://github.com/SteveTheEngineer/SS-Components/wiki/User-Introduction) page. This will be essential for making and debugging your add-on plugins!
 
 # Components
-There aren't any limitations to what a component can be, but there are some builtin classes and interfaces to assist your development. There are 2 builtin component bases in Steve's Series | Components, and some interfaces to standardize some component functions. Also keep in mind that ALL components MUST have a ComponentLocation constructor. After you have your component you have to register it using `ComponentLocation#register(Plugin plugin, String id, Class<? extends Component> componentClass)`. Keep in mind that the register method should ONLY EVER be called in the onLoad method of your plugin. Don't forget to add SS-Components to the dependencies of your plugin!
+There aren't any limitations to what a component can be, but there are some builtin classes and interfaces to assist your development. There are 2 builtin component bases in Steve's Series | Components, and some interfaces to standardize some component functions. They are described later in this introduction. Also keep in mind that ALL components MUST have a ComponentLocation constructor. After you have your component you have to register it using `ComponentLocation#register(Plugin plugin, String id, Class<? extends Component> componentClass)`. Keep in mind that the register method should ONLY EVER be called in the onLoad method of your plugin. Don't forget to add SS-Components to the dependencies of your plugin!
 
 # Block Components
 Block component is one of the 2 builtin component bases in Steve's Series | Components. A block component is a component that, well, represents a block. The block components are really easy to create:
@@ -60,7 +60,7 @@ public class MyComponent extends BlockComponent implements ConfigurableComponent
 ```
 You can find all builtin configuration elements [here](https://github.com/SteveTheEngineer/SS-Components/tree/master/src/main/java/me/ste/stevesseries/components/component/configuration/element/builtin)
 
-# Activatable Component
+# Activatable Components
 Activatable components are components that, well, can be activated. this is how it's done. This is also an example of using writeToJson and readFromJson:
 ```java
 public class MyComponent extends BlockComponent implements ActivatableComponent {
