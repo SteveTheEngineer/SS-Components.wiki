@@ -51,7 +51,7 @@ public class MyComponent extends BlockComponent implements ConfigurableComponent
         super(location, Material.DIAMOND_BLOCK);
     }
 
-    private final List<ConfigurationElement> configuration = Arrays.asList(new BooleanConfigurationElement("State", () -> this.state, state -> this.state));
+    private final List<ConfigurationElement> configuration = Arrays.asList(new BooleanConfigurationElement("State", () -> this.state, state -> this.state = state));
     @Override
     public Collection<ConfigurationElement> getConfiguration() {
         return this.configuration;
