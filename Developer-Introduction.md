@@ -62,7 +62,7 @@ public class MyComponent extends BlockComponent implements ConfigurableComponent
 You can find all builtin configuration elements [here](https://github.com/SteveTheEngineer/SS-Components/tree/master/src/main/java/me/ste/stevesseries/components/component/configuration/element/builtin)
 
 # Activatable Components
-Activatable components are components that, well, can be activated. this is how it's done. This is also an example of using writeToJson and readFromJson:
+Activatable components are components that, well, can be activated. This is how it's done. This is also an example of using writeToJson and readFromJson:
 ```java
 public class MyComponent extends BlockComponent implements ActivatableComponent {
     private boolean activated = false;
